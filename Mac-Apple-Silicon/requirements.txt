@@ -1,0 +1,9 @@
+--index-url https://www.paddlepaddle.org.cn/packages/stable/cpu/
+--extra-index-url https://pypi.org/simple
+paddlepaddle==3.2.1
+paddleocr[doc-parser]
+fastapi==0.162.2
+uvicorn[standard]==0.54.0
+python-multipart==0.0.33
+pypdfium2
+mlx-vlm>=0.3.11

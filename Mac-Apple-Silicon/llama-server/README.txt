@@ -1,0 +1,1 @@
+Place the Apple Silicon Metal llama-server executable and any required dylibs in this folder. The app searches recursively for an executable named llama-server. GGUF model weights are separate; see ../README.md.

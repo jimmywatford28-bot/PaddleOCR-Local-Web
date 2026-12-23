@@ -1,0 +1,1 @@
+Place the Windows NVIDIA CUDA llama-server.exe and any required DLLs in this folder. The app searches recursively for llama-server.exe (or llama-server). GGUF model weights are separate; see ../README.md.
